@@ -4,7 +4,7 @@ This repo (Hugging Face Space) is where the files are located: https://huggingfa
 
 This is for the research project: Analyzing TIME Magazine Cover Design with CNNs and Claude
 
-Developed a multimodal machine learning model using PyTorch and a pre-trained ResNet-50 CNN (Convolutional Neural Network) model and Claude model which created robust, complex design features of TIME magazine cover images, improving upon existing research of using a simple CNN model for design analysis. Claude has not been used very much for creative insights research, and this type of model could assist design teams in the real world.
+Designed and implemented a multimodal machine learning model using PyTorch that pairs ResNet-50's low-level visual feature extraction with Claude's capacity for art direction, layout analysis, and thematic interpretation to study design patterns across TIME magazine covers. The model advances beyond conventional CNN-only approaches, demonstrating a novel and practical application of LLMs in creative design research.
 
 HF Space folder break down:
 
